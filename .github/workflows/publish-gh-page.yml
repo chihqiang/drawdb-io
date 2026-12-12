@@ -39,6 +39,5 @@ jobs:
         with:
           publish_dir: dist
           target_branch: gh-pages
-          commit_message: ${{ steps.get_sha.outputs.sha }}  # 这里是 hash
+          commit_message: ${{ steps.get_sha.outputs.sha }}
           cname: gh.drawdb.zhiqiang.wang
-          token: ${{ secrets.REPO_TOKEN }}
